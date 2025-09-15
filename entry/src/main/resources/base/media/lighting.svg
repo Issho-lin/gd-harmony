@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 4</title>
+    <defs>
+        <polygon id="path-1" points="6.76505151e-05 4.83401269 28.9930491 4.83401269 28.9930491 19.3306162 6.76505151e-05 19.3306162"></polygon>
+        <linearGradient x1="81.1634714%" y1="67.5524184%" x2="25.4935782%" y2="27.6759106%" id="linearGradient-3">
+            <stop stop-color="#ED6545" offset="0%"></stop>
+            <stop stop-color="#FFE0D8" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-4" points="4.41081362 0 24.5785598 0 24.5785598 28.9928913 4.41081362 28.9928913"></polygon>
+        <linearGradient x1="59.9718335%" y1="89.3127308%" x2="42.1583204%" y2="8.8817842e-14%" id="linearGradient-6">
+            <stop stop-color="#ED6545" offset="0%"></stop>
+            <stop stop-color="#FFE0D8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="81.1634714%" y1="80.9766088%" x2="25.4935782%" y2="10.6023187%" id="linearGradient-7">
+            <stop stop-color="#ED6545" offset="0%"></stop>
+            <stop stop-color="#FFE0D8" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="app页面汇总" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="应用" transform="translate(-131.000000, -609.000000)">
+            <g id="编组-4" transform="translate(131.641574, 609.253554)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Clip-2"></g>
+                <path d="M14.4966035,4.83401269 C22.502591,4.83401269 28.993207,11.3246287 28.993207,19.3306162 L20.8013264,19.3309692 C20.0759029,22.1353877 17.5286353,24.2066881 14.497731,24.2070684 C11.4657961,24.2076386 8.9175235,22.1360575 8.19190211,19.3310437 L0,19.3306162 C0,11.3246287 6.49061597,4.83401269 14.4966035,4.83401269 Z M19.1177633,19.3305705 L9.876,19.3300127 L9.94322393,19.5103052 C10.6658128,21.3175851 12.4343258,22.5981135 14.4966035,22.5981135 C16.6266078,22.5981135 18.4432359,21.232097 19.1177633,19.3305705 Z" id="形状结合" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+                <mask id="mask-5" fill="white">
+                    <use xlink:href="#path-4"></use>
+                </mask>
+                <g id="Clip-4"></g>
+                <path d="M13.6915624,-9.02006877e-05 L15.3025466,-9.02006877e-05 L15.3025466,5.43991326 L13.6915624,5.43991326 L13.6915624,-9.02006877e-05 Z M9.44401198,24.7841272 L10.8376126,25.5900703 L9.57164596,27.780143 L8.17804533,26.9741999 L9.44401198,24.7841272 Z M22.3893892,21.2092485 L24.5785598,22.4734111 L23.7723912,23.8690412 L21.583446,22.6039766 L22.3893892,21.2092485 Z M19.550999,24.7850292 L20.8151617,26.9751019 L19.420659,27.780143 L18.1564964,25.5900703 L19.550999,24.7850292 Z M13.6915624,26.4647915 L15.3025466,26.4647915 L15.3025466,28.9928913 L13.6915624,28.9928913 L13.6915624,26.4647915 Z" id="形状结合" fill="url(#linearGradient-6)" fill-rule="nonzero" mask="url(#mask-5)"></path>
+                <polygon id="路径" fill="url(#linearGradient-7)" fill-rule="nonzero" points="6.60088631 21.2083465 7.40592745 22.6028491 5.21698226 23.8670117 4.41081362 22.4713816"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

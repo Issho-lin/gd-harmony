@@ -1,0 +1,6 @@
+export enum EmitterEventId {
+  'WORK_ORDER_POOL_LIST' = 2001,
+  'WORK_ORDER_MY_LIST' = 2002,
+  'REPAIR_ORDER_DETAIL' = 2003,
+  'ALARM_ORDER_DETAIL' = 2004
+}

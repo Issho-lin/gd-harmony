@@ -1,0 +1,18 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Login/Index",
+    "pages/Project",
+    "pages/TabBar/Index",
+    "pages/WorkOrder/Pool",
+    "pages/WorkOrder/repair/Detail",
+    "pages/WorkOrder/repair/Handle",
+    "pages/WorkOrder/repair/Forward",
+    "pages/WorkOrder/repair/Send",
+    "pages/WorkOrder/repair/Receive",
+    "pages/WorkOrder/MyOrder",
+    "pages/WorkOrder/alarm/Handle",
+    "pages/WorkOrder/alarm/Detail",
+    "pages/WorkOrder/repair/Create"
+  ]
+}
